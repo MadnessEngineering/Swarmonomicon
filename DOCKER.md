@@ -15,7 +15,7 @@ This guide provides instructions for deploying the Swarmonomicon project using D
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/DanEdens/Swarmonomicon.git
+   git clone https://github.com/MadnessEngineering/Swarmonomicon.git
    cd Swarmonomicon
    ```
 
