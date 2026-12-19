@@ -37,7 +37,7 @@ Each agent owns its own todo queue. Tasks cascade through priorities, get enhanc
 - **Inventorium** reads the results via REST API to display in the dashboard
 - **MongoDB** (`RTK_MONGO_URI` / `RTK_MONGO_DB`) is the shared persistence layer
 
-Swarmonomicon is a planned module of [Tinker](https://github.com/DanEdens/Tinker). It currently lives as a git submodule at `projects/common/Swarmonomicon`.
+Swarmonomicon was first planned as a module of [Tinker](https://github.com/MadnessEngineering/Tinker), back when Tinker was more than a browser. It currently lives as a git submodule at `projects/common/Swarmonomicon`.
 
 ---
 
@@ -412,7 +412,7 @@ MIT. Tinker responsibly.
 
 ## Subrepo Structure
 
-This project is a cog in the grand machine of [Madness Interactive](https://github.com/DanEdens/madness_interactive) — a monorepo of mad science, automation, and carefully version-controlled chaos. Each subproject is modular, each is interconnected, and together they form something greater than the sum of their parts.[^3]
+This project is a cog in the grand machine of [Madness Interactive](https://github.com/MadnessEngineering/Madness_Interactive) — a monorepo of mad science, automation, and carefully version-controlled chaos. Each subproject is modular, each is interconnected, and together they form something greater than the sum of their parts.[^3]
 
 [^3]: Or at least noisier. The MQTT broker never sleeps.
 
